@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        
+        <!-- Left Column: Clock, Greeting & Pomodoro -->
+        <div class="main-column">
+            
+            <div class="widget clock-widget">
+                <div class="clock" id="clock">00:00</div>
+                <div class="date" id="date">Loading date...</div>
+                <div class="greeting-container">
+                    <span id="greeting-text" class="greeting">Good day,</span>
+                    <span id="user-name" class="name-editable" contenteditable="true" spellcheck="false" title="Click to edit name">Guest</span>
+                </div>
+            </div>
+
+            <div class="widget pomodoro-widget">
+                <h2><i class="fa-solid fa-stopwatch"></i> Focus Timer</h2>
+                <div class="pomodoro-settings" title="Click to change Pomodoro duration">
+                    <span id="pomodoro-duration" class="editable-duration" contenteditable="true" spellcheck="false">25</span> min
+                </div>
+                <div class="timer-display" id="timer-display">25:00</div>
+                <div class="timer-controls">
+                    <button id="btn-start" class="btn btn-primary"><i class="fa-solid fa-play"></i> Start</button>
+                    <button id="btn-pause" class="btn btn-secondary"><i class="fa-solid fa-pause"></i> Pause</button>
+                    <button id="btn-reset" class="btn btn-danger"><i class="fa-solid fa-rotate-right"></i> Reset</button>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Right Column: To-Do & Quick Links -->
+        <div class="side-column">
+
+            <div class="widget todo-widget">
+                <h2><i class="fa-solid fa-list-check"></i> To-Do List</h2>
+                <div class="todo-input-container">
+                    <input type="text" id="todo-input" placeholder="What needs to be done?">
+                    <button id="btn-add-todo" class="btn btn-primary"><i class="fa-solid fa-plus"></i></button>
+                </div>
+                <ul class="todo-list" id="todo-list">
+                    <!-- Todos will be injected here -->
+                </ul>
+            </div>
+
+            <div class="widget links-widget">
+                <h2><i class="fa-solid fa-link"></i> Quick Links</h2>
+                <div class="links-input-container">
+                    <input type="text" id="link-title" placeholder="Title (e.g. Google)">
+                    <input type="url" id="link-url" placeholder="URL (e.g. https://google.com)">
+                    <button id="btn-add-link" class="btn btn-primary"><i class="fa-solid fa-plus"></i></button>
+                </div>
+                <div class="links-grid" id="links-grid">
+                    <!-- Links will be injected here -->
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
